@@ -79,3 +79,5 @@ The quality gate is **unverified**. A successful dry run is not a SonarQube anal
 2. Make a compatible scanner available on PATH; `sonar-scanner` was not detected. Configure the server URL, project key, `src` as sources and `tests` as tests. Exclude generated runs and dependencies.
 3. Add scheduler tests for timing, missed slots, failed scans and restart behavior. Generate JavaScript LCOV coverage and point `sonar.javascript.lcov.reportPaths` at the actual report. Plain `node --test` does not produce LCOV.
 4. Run analysis, address findings and review security hotspots as required by the assigned gate. Verify the server's final quality gate status for the analyzed revision.
+
+The six-hour run log and the SonarQube Cloud quality gate are verified separately.
